@@ -1,0 +1,45 @@
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+#status {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    font-weight: bold;
+}
+#status.connected { background: #d4edda; color: #155724; }
+#status.error { background: #f8d7da; color: #721c24; }
+#gamepads {
+    margin: 20px 0;
+}
+.gamepad {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #f9f9f9;
+}
+.gamepad-id {
+    font-family: monospace;
+    font-size: 0.9em;
+    color: #666;
+}
+#log {
+    margin: 20px 0;
+    padding: 10px;
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.85em;
+    max-height: 300px;
+    overflow-y: auto;
+}
+.log-entry {
+    padding: 2px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
